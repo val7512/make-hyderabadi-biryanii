@@ -3,7 +3,7 @@ This website displays the recipe of Biryani
 It includes ingredients as well detailed instructions.
 
 
-Biryani is a super famous food in Hyderabad and super tasty and nutricious.
+Biryani is a super famous food in Hyderabad and is super tasty and nutritious.
 
 
 It is a blend of Indian spices and Persian cooking methods.
